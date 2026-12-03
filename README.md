@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **This repository is archived.** This vLLM NVFP4 recipe is legacy and has been superseded by
+> [Tessera](https://github.com/kindlingai/tessera), Kindling's inference engine. Current recipes, Tessera recipes
+> included, live in [kindlingai/recipes](https://github.com/kindlingai/recipes), the Kindling recipes monorepo: the
+> [recipe index](https://github.com/kindlingai/recipes#recipes) lists every current recipe. Open issues and pull
+> requests in kindlingai/recipes.
+>
+> The rest of this README is the recipe as it was when this repo was archived.
+
 # GLM-5.3-Flash on DGX Spark (GB10): TP=2, 3, 4 or 6
 
 Need help? Join us on Discord: https://discord.gg/8EAvYPV2rE
